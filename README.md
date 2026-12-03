@@ -22,6 +22,16 @@ Built for **#HackLaguna 2026** with **Quest Laguna**.
 
 ---
 
+## Screenshots
+
+<img width="682" height="464" alt="beenthere4" src="https://github.com/user-attachments/assets/34579f93-6825-4dac-b473-efe2009e9257" />
+<img width="525" height="407" alt="beenthere5" src="https://github.com/user-attachments/assets/776ef6eb-89b9-486e-bb14-0041690a191b" />
+<img width="525" height="408" alt="beenthere3" src="https://github.com/user-attachments/assets/5014cb51-7289-4c01-9639-ce166522c241" />
+<img width="560" height="533" alt="beenthere2" src="https://github.com/user-attachments/assets/0422d337-4b36-45da-90c1-595d44c1c3f9" />
+<img width="686" height="463" alt="beenthere" src="https://github.com/user-attachments/assets/8096d8cb-8153-4318-960d-bf294e8a0727" />
+
+---
+
 ## How to run it
 
 The pages are plain HTML, CSS and JavaScript, so there's nothing to install or build. You only need a small local web server.
@@ -104,3 +114,13 @@ This prototype shows the safety ideas we'd build for real:
 - Fact checks go public only when mentors from different ministries agree they're helpful.
 
 In a real launch, mentor verification, moderation and data storage would need a proper backend.
+
+---
+
+## Members
+
+Billy Salamat
+Mhavie Salise
+Aero Trono
+MJ Damian
+---
